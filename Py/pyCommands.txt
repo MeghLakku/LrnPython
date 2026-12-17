@@ -1,0 +1,9 @@
+1. TO GET THE PYTHON VERSION
+   PS E:\LrnPy> python --version
+   Python 3.12.3
+
+2. TO RUN PY FILE
+   PS E:\LrnPy>python hello.py
+
+
+
